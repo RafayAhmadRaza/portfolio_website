@@ -163,6 +163,20 @@
                     </article>
 
                     <article class="project-card">
+                        <img src="images/shinytracker.png" alt="Screenshot of Pokemon Shiny Hunt Tracker project">
+
+                        <h3>Pokemon Shiny Hunt Tracker</h3>
+                        <p>A local Streamlit app for tracking shiny hunts: encounters and eggs, game-accurate base odds with Shiny Charm and Masuda Method, and phases for shinies found before the target. All data lives in plain CSV files with validated writes, atomic saves and timestamped backups.</p>
+                        <div class="tags">
+                            <h3>Tools</h3>
+                            <span>Python, Streamlit, Pandas, Pytest</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/RafayAhmadRaza/shiny_hunt_counter_pokemon_cli">Github Repository</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
                         <img src="images/book_recommender.png" alt="Screenshot of Book Recommender project">
                         <h3>Book Recommender</h3>
                         <p>A tiny command-line TBR manager that tells me what to read because apparently choosing a book myself is too difficult.</p>
@@ -172,6 +186,45 @@
                         </div>
                         <div class="links">
                             <a href="https://github.com/RafayAhmadRaza/book_recommender">Github Repository</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>DSi Save Finder <span class="wip-badge">WIP</span></h3>
+                        <p>Nintendo DSi homebrew that scans the SD card for .sav files and moves them to and from a PC over Wi-Fi, with a small FastAPI server and a Streamlit control panel on the other end. Only save files are ever touched, never ROMs, NAND or firmware. Work in progress.</p>
+                        <div class="tags">
+                            <h3>Tools</h3>
+                            <span>C (devkitARM, libnds), Python, FastAPI, Streamlit, Pytest</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/RafayAhmadRaza/DSI_Save_Finder">Github Repository</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Book MCP Server</h3>
+                        <p>An MCP server that lets an LLM search a personal library locally. EPUB/PDF text and Tesseract-OCR'd scans are chunked into two Milvus Lite collections, exposed as semantic search, per-book search, single-page OCR and quiz-context tools. The database never leaves the machine.</p>
+                        <div class="tags">
+                            <h3>Tools</h3>
+                            <span>Python, MCP, Milvus Lite, ONNX, PyMuPDF, Tesseract, LangChain</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/RafayAhmadRaza/book-mcp-server">Github Repository</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <video autoplay loop muted playsinline>
+                            <source src="images/snake-demo.mp4" type="video/mp4">
+                        </video>
+                        <h3>Snake RL - Deep Q-Learning</h3>
+                        <p>A Snake agent trained with Deep Q-Learning from scratch in PyTorch. A 14-value state adds flood-fill free-space features to the usual danger and direction flags, and action masking stops it picking an immediately fatal move. Includes the training loop and a headless recorder that renders demos through ffmpeg.</p>
+                        <div class="tags">
+                            <h3>Tools</h3>
+                            <span>Python, PyTorch, Pygame, NumPy, Matplotlib</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/RafayAhmadRaza/snake-rl-dqn">Github Repository</a>
                         </div>
                     </article>
 
